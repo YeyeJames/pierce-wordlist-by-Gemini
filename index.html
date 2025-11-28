@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧩 Pierce 專用拼字練習</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌟 Pierce 專用拼字大挑戰</h1>
+        <div id="coin-info">
+            <span id="current-coins">💰 目前金幣: 0</span>
+            <span id="coin-rule">
+                </span>
+        </div>
+    </header>
+
+    <main>
+        <div id="controls">
+            <label for="week-select">🧩 選擇週次:</label>
+            <select id="week-select"></select>
+            <button id="read-word-btn" class="action-btn">🎧 朗讀單字</button>
+        </div>
+
+        <div id="quiz-area">
+            <p>請輸入您聽到的單字：</p>
+            <input type="text" id="answer-input" placeholder="在這裡拼寫單字">
+            <button id="submit-btn" class="action-btn">✅ 檢查答案</button>
+            <button id="next-btn" class="action-btn" disabled>👉 下一題</button>
+        </div>
+
+        <div id="feedback-area">
+            </div>
+    </main>
+    
+    <aside id="store-panel">
+        <button id="toggle-store-btn" class="action-btn">🛒 打開/關閉商店</button>
+        <div id="store-content" class="hidden">
+            <h3>🛒 商店 (用金幣購買樂趣!)</h3>
+            <div id="store-items">
+                </div>
+        </div>
+    </aside>
+
+    <div id="fireworks-display" class="fireworks hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
